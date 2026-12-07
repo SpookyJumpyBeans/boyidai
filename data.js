@@ -57,7 +57,7 @@ window.SIGNAL = [
 
 window.EXPERIENCE = [
   { company: "UVA Research", logo: { src: "assets/logo-uva-research.png", bg: "#fff", fit: "full" }, role: "Undergraduate Researcher",
-    detail: "Fixing fault-tolerance bugs in Apache Solr, ZooKeeper and HBase cluster coordination: 14 PRs upstreamed, 5 merged",
+    detail: "Fixing fault-tolerance bugs in Apache Solr, ZooKeeper and HBase cluster coordination: 14 PRs upstreamed, 6 merged",
     dates: "Sep 2026 to Present", place: "Charlottesville, VA", href: "#open-source" },
   { company: "Capital One", logo: { src: "assets/logo-capital-one.svg", bg: "#fff", fit: "wide" }, role: "Software Engineering Intern", detail: "Cloud cost alerting API in Go on AWS",
     dates: "Jun 2026 to Aug 2026", place: "Richmond, VA", href: "#case-capital-one" },
@@ -190,8 +190,8 @@ window.POSTS = [
 
 window.CONTRIBUTIONS = [
   { repo: "apache/hbase", number: 8938, title: "Removing an RSGroup can race with creating a namespace that uses it", status: "open", date: "2026-11-26" },
-  { repo: "apache/hbase", number: 8921, title: "Backup repair does not release an exclusive lock taken by an operation that never recorded itself", status: "open", date: "2026-11-21" },
-  { repo: "apache/hbase", number: 8898, title: "Master active time can go backwards after a failover to a master whose clock is behind", status: "open", date: "2026-11-16" },
+  { repo: "apache/hbase", number: 8921, title: "A lost response to taking the backup exclusive lock leaves every later backup operation blocked", status: "open", date: "2026-11-21" },
+  { repo: "apache/hbase", number: 8898, title: "Master active time can go backwards after a failover to a master whose clock is behind", status: "merged", date: "2026-11-16" },
   { repo: "apache/zookeeper", number: 2508, title: "Recipe tests that extend ClientBase are silently skipped", status: "open", date: "2026-11-14" },
   { repo: "apache/zookeeper", number: 2506, title: "LeaderElectionSupport fails on a withdrawn offer and leaves its own offer behind", status: "open", date: "2026-11-13" },
   { repo: "apache/zookeeper", number: 2504, title: "Container cleanup can delete a node that was created at the same path after the container was picked", status: "open", date: "2026-11-12" },
